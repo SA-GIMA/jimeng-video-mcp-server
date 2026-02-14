@@ -11,9 +11,18 @@
 
 ## 安装
 
+### 常规安装（海外环境）
 ```bash
 cd jimeng-video-mcp-server
 npm install
+npm run build
+```
+
+### 国内环境安装（解决 SSL 证书/网络问题）
+如果在国内使用时遇到 SSL 证书错误、安装缓慢或连接超时问题，请使用以下命令：
+```bash
+cd jimeng-video-mcp-server
+npm install --registry=https://registry.npmmirror.com --verbose --unsafe-perm --strict-ssl=false
 npm run build
 ```
 
@@ -38,7 +47,6 @@ npm run build
 ```
 
 > ⚠️ 将路径替换为实际路径。`NODE_TLS_REJECT_UNAUTHORIZED` 仅在有代理/VPN 时需要。
-
 
 ## 提供的工具
 
@@ -88,4 +96,5 @@ npm run build
 
 ```bash
 VOLC_ACCESS_KEY_ID=你的AK VOLC_SECRET_ACCESS_KEY=你的SK npm run test-connection
+```
 ```
